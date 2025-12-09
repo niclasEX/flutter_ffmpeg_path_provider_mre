@@ -1,0 +1,1 @@
+Github issue https://github.com/sk3llo/ffmpeg_kit_flutter/issues/129
